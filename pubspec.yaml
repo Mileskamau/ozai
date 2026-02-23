@@ -1,0 +1,62 @@
+name: ozai
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+# CORRECTED flutter_native_splash configuration
+flutter_native_splash:
+  color: "#121212"
+  image: "assets/images/ozai.jpg"
+  android: true
+  ios: true
+  web: false
+  android_gravity: "center"
+  ios_content_mode: "center"
+  # Remove "branding" and "fill" parameters as they're causing issues
+  # branding: "assets/images/ozai.jpg"
+  # fill: true
+  # web_remove: true
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.2
+  google_fonts: ^6.1.0
+  url_launcher: ^6.1.11
+  font_awesome_flutter: ^10.4.0
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.17.1
+  firebase_database: ^10.3.1
+  google_sign_in: ^6.1.5
+  http: ^1.1.0
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+  encrypt: ^5.0.1
+  cloud_firestore: ^4.14.2
+  firebase_storage: ^11.5.4
+  supabase_flutter: ^2.1.1
+  flutter_paypal: 0.2.1
+  provider: ^6.1.0 
+  # Remove flutter_native_splash from here - it should only be in dev_dependencies
+  # flutter_native_splash: ^2.3.9
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.3.9  # Move it here
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/ozai.jpg"
